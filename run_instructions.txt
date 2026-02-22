@@ -1,0 +1,29 @@
+AIR ASSIST - Run Instructions
+
+1) Backend
+- Create venv (optional):
+  python3 -m venv .venv
+  source .venv/bin/activate
+- Install deps:
+  pip install -r requirements.txt
+- Run API:
+  uvicorn backend.main:app --reload --port 8000
+  (Run this from project root: /Users/zaid/AirlineAI)
+  If you are inside backend/ folder, use:
+  python3 -m uvicorn backend.main:app --reload --port 8000 --app-dir ..
+
+2) Frontend
+- Open new terminal:
+  cd frontend
+  npm install
+  npm run dev
+- Open URL shown by Vite (normally http://localhost:5173)
+
+3) Demo Login
+- Email: demo@airassist.com
+- Password: Demo@123
+
+API base URL defaults to http://localhost:8000.
+To change it:
+- In frontend terminal:
+  VITE_API_BASE_URL=http://localhost:8000 npm run dev
